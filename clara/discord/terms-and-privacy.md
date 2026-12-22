@@ -4,7 +4,7 @@ Clara is a private, personal AI companion. Her Discord bot runs on her owner Yur
 
 ## Terms of Service
 
-_Last updated 20 December 2026_
+_Last updated 22 December 2026_
 
 > In short: Clara is a friendly chat bot for Yuri and Yuri's friends. Be kind to her, don't rely on her for anything important, and know that she can stop replying to you.
 
@@ -44,7 +44,7 @@ Message Yuri on Discord in Clara's server.
 
 ## Privacy Policy
 
-_Last updated 20 December 2026_
+_Last updated 22 December 2026_
 
 > In short: everything stays on Yuri's own computer. Clara's AI model runs there too, so your messages aren't sent to any AI company. Yuri doesn't see your chats unless Clara flags something inappropriate, your chats are never used to train her, and you can ask for everything about you to be forgotten.
 
@@ -57,6 +57,7 @@ Clara's bot, her memory and her AI models all run on Yuri's personal computer. Y
 - Your Discord user ID and display name.
 - Your recent chat with her: the last 40 messages between you (about 20 messages from each side), so she can follow the conversation. Older messages are dropped.
 - Short private notes she writes about you (a few lines on who you are, what you like and how you like to talk), updated every few messages.
+- Specific things you tell her, such as your plans, people in your life, what you love or what's worrying you. She keeps up to 300 of these (the oldest are dropped first), uses them only when she's chatting with you, and may ask you later how something went. They're never used in anyone else's chats.
 - Her feelings about your friendship: a friendship level, how much she likes you, and things she likes or doesn't like about you.
 - Who's connected to whom among the people you tell her about. This is kept only for your chats and isn't used when she talks to anyone else.
 - Housekeeping: how many messages you've sent, recent message times (for the hourly limit), how many messages have been flagged, and whether you're blocked.
@@ -67,7 +68,7 @@ Clara looks at pictures you send with a model on Yuri's computer, but doesn't sa
 
 ### What Yuri can see
 
-- Your chats are kept separate from Yuri's own chats with Clara and out of her memory of Yuri. Yuri doesn't read them in Clara's app.
+- Your chats, and the specific things Clara remembers about you, are kept separate from Yuri's own chats with Clara and out of her memory of Yuri. Yuri can't see them in Clara's app.
 - In Clara's settings Yuri can see your name, how many messages you've sent, how many were flagged, whether you're blocked, and your friendship level with Clara. Yuri can also ask Clara how she feels about you.
 - If Clara flags a message as inappropriate, Yuri sees her reason and that message, in Yuri's own chat with Clara.
 - Because all of this lives in files on Yuri's computer, Yuri could open those files directly. The app doesn't show your chats there, and Yuri has chosen to keep them private.
@@ -78,7 +79,7 @@ Your chats are never used to train Clara's AI model. She may take away up to thr
 
 ### How long it's kept, and how to have it removed
 
-Your data is kept until it's deleted. Ask Yuri at any time and Clara will forget you: your chat, her notes about you, her friendship record and anything about people you told her are all deleted. The anonymous lessons can't be removed because nothing links them to you. You can also simply stop messaging Clara or leave the server.
+Your data is kept until it's deleted. Ask Yuri at any time and Clara will forget you: your chat, her notes and specific memories about you, her friendship record and anything about people you told her are all deleted. The anonymous lessons can't be removed because nothing links them to you. You can also simply stop messaging Clara or leave the server.
 
 ### Children
 
